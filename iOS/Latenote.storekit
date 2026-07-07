@@ -1,0 +1,29 @@
+{
+  "identifier": "storekit_config",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "2.99",
+      "familyShareable": false,
+      "internalID": "NC1",
+      "localizations": [
+        {
+          "description": "Estimate how much a missing assignment could affect your final grade.",
+          "displayName": "Grade Impact Estimator",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.shimondeitel.latenote.pro",
+      "referenceName": "Latenote Pro",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_locale": "en_US"
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
